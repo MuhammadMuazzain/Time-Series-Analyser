@@ -42,6 +42,11 @@ A high-performance REST API for time series analysis and forecasting, built with
 
 ## Setup
 
+0. Clone the repo:
+```bash
+git clone  https://github.com/MuhammadMuazzain/Time-Series-Analyser.git
+```
+
 1. Create virtual environment:
 ```bash
 python -m venv venv
